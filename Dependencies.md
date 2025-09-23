@@ -2,7 +2,7 @@ All the libraries you need before using the Vibe app.
 
 - `gobject-introspection`
 - `glib2`; `glib2-devel`
-- `gstreamer`; `gst-plugins-base`; `gstreamer-plugins` ([optional plugins](#optionals))
+- `gstreamer`; `gst-plugins-base`; `gstreamer-plugins` (there are also [optional plugins](#optionals))
 - `gjs`
 
 ### Optionals

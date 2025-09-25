@@ -11,4 +11,4 @@ Welcome to the vibe wiki!
 <!-- Wiki Pages -->
 [dependencies]: https://github.com/retrozinndev/vibe/wiki/Dependencies
 [plugins]: https://github.com/retrozinndev/vibe/wiki/Plugins
-[developing plugins]: https://github.com/retrozinndev/vibe/wiki/Developing_Plugins
+[developing plugins]: https://github.com/retrozinndev/vibe/wiki/Developing-Plugins

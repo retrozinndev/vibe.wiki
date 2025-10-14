@@ -13,3 +13,6 @@ For more media compatibility, you may install extra gstreamer plugins.
 - `gst-plugins-good`
 - `gst-plugins-bad`
 - `gst-plugins-ugly`
+
+### "Compile"-time dependency
+- `esbuild`(globally installed through a node pm or via your system's package manager)

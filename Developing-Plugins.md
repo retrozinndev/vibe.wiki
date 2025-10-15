@@ -1,16 +1,15 @@
 To make plugins for the Vibe music player, you can use the example base project [retrozinndev/vibe-plugin], which explains how to use the [retrozinndev/libvibe] library to develop your plugin and compile it.
 
 ### Cloning the example
-You need `--recurse-submodules`, so the library comes together with it:
-```zsh
-git clone https://github.com/retrozinndev/libvibe.git
-```
+The example plugin is a template repository, meaning you can just create a new repo 
+using the template as a start.
+Just go to the [retrozinndev/vibe-plugin] repo and click in the "Use this template" 
+green button on the top and create your repo from there.
 
-Didn't use the flag to clone it? You can run inside the repository:
+Or, you can just clone it using git and change the remote manually:
 ```zsh
-git submodule init && git submodule update
+git clone https://github.com/retrozinndev/vibe-plugin.git
 ```
-to get the submodules installed.
 
 ### Learning
 You can take look at the [libvibe documentation] or just follow the same structure you see in the example code(`src/plugin.ts`). Classes, Properties and Methods all have in-code documentation(JSDoc) explaining what they're meant for, so most times you can just go and start coding without changing windows the whole time.

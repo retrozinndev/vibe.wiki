@@ -11,6 +11,12 @@ Or, you can just clone it using git and change the remote manually:
 git clone https://github.com/retrozinndev/vibe-plugin.git
 ```
 
+Then, in the example plugin directory, run:
+```zsh
+pnpm install
+```
+to install all the dependencies.
+
 ### Learning
 You can take look at the [libvibe documentation] or just follow the same structure you see in the example code(`src/plugin.ts`). Classes, Properties and Methods all have in-code documentation(JSDoc) explaining what they're meant for, so most times you can just go and start coding without changing windows the whole time.
 

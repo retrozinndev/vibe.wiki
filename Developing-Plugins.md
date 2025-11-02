@@ -13,7 +13,7 @@ git clone https://github.com/retrozinndev/vibe-plugin.git
 
 Then, in the example plugin directory, run:
 ```zsh
-pnpm install
+pnpm install ; pnpm types
 ```
 to install all the dependencies.
 

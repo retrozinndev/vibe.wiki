@@ -24,7 +24,7 @@ You can take a look at the [libvibe documentation](not ready yet) or just follow
 During the build process(bundling), the script automatically replaces the variables `VIBE_PLUGIN_VERSION` to the version specified in the plugin's `package.json` file and `GRESOURCES_FILE` to the respective [GResource](#storing-data) file directory(can be specified in the build command, see `pnpm build -h` or `bash scripts/build.sh -h`).
 
 ### Storing data
-GResources can be used to store icons, images and extra data that is not code in a secure and compressed way. You can take a look in the libvibe docs' Plugin page to learn more on how to use this feature(not done yet).
+GResources can be used to bundle icons, images and extra data in a single `.gresource` file. You can take a look in the libvibe docs' Plugin page to learn more on how to use this feature(not done yet).
 
 
 <!-- repository references -->

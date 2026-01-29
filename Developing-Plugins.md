@@ -18,7 +18,7 @@ pnpm install ; pnpm types
 to install all the dependencies.
 
 ### Learning
-You can take look at the [libvibe documentation] or just follow the same structure you see in the example code(`src/plugin.ts`). Classes, Properties and Methods all have in-code documentation(JSDoc) explaining what they're meant for, so most times you can just go and start coding without changing windows the whole time.
+You can take a look at the [libvibe documentation](not ready yet) or just follow the same structure you see in the example code(`src/plugin.ts`). Classes, Properties and Methods all have in-code documentation(JSDoc) explaining what they're meant for, so most times you can just go and start coding without changing apps the whole time.
 
 ### Updating build information
 During the build process(bundling), the script automatically replaces the variables `VIBE_PLUGIN_VERSION` to the version specified in the plugin's `package.json` file and `GRESOURCES_FILE` to the respective [GResource](#storing-data) file directory(can be specified in the build command, see `pnpm build -h` or `bash scripts/build.sh -h`).
